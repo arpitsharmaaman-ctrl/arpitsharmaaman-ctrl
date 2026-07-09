@@ -14,10 +14,12 @@
 💻 Passionate about building software applications and solving real-world problems through code.
 
 🌱 Currently exploring:
-- Artificial Intelligence & Generative AI
-- Full-Stack Development
+- Software Engineering & Design Principles
+- Full-Stack Web Development
+- Backend Development with Java & Python
+- RESTful API Development
 - Cloud Computing with Microsoft Azure
-- Data Engineering & Big Data Technologies
+- Artificial Intelligence & Generative AI
 
 📚 I enjoy learning new technologies and continuously improving my development skills.
 
@@ -54,8 +56,9 @@
 ## 📜 Certifications
 
 - Microsoft Certified: Azure Data Fundamentals (DP-900)
-- Data Visualization with Python
-- 5G Network Fundamentals
+- IBM Certified: Big Data Engineer | Programming in Python | RDBMS
+- Certified in Data Visualization with Python (Coursera)
+- Certified in 5G Network Fundamentals (Coursera)
 
 ---
 
