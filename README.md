@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Arpit Sharma</h1>
+<h1 align="center">Hi 👋, I'm Arpit</h1>
 <h3 align="center">B.Tech CSE (Big Data Analytics) | Software Developer | AI & Data Enthusiast</h3>
 
 <p align="center">
